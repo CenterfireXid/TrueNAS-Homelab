@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **Project Status: Deprecated — December 2026**
+>
+> This repository is no longer actively maintained following the transition from a TrueNAS SCALE environment hosted on a repurposed gaming PC to a dedicated Raspberry Pi-based Linux and Docker infrastructure, primarily to reduce power consumption, ongoing operating costs, and physical footprint (my wife said the old PC was an eyesore).
+>
+> Active development, infrastructure configurations, technical documentation, and disaster recovery procedures have moved to [XRP-Homelab](https://github.com/CenterfireXid/xrp-homelab).
+>
+> This repository remains available as a historical reference, primarily documenting the post-Electric Eel iteration of my TrueNAS SCALE environment and its transition from Kubernetes-based application hosting to Docker.
+
 # 🧭 Homelab Project Roadmap
 
 A living document outlining my ongoing and future homelab projects — covering infrastructure, automation, networking, monitoring, and experimental builds.  
